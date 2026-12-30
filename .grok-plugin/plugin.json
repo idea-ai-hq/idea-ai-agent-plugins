@@ -1,0 +1,19 @@
+{
+  "name": "idea-ai",
+  "version": "1.1.0",
+  "description": "Generate and edit images, video, music, voice-over and 3D with leading AI models through idea.ai's hosted MCP server, billed to your idea.ai coins. Sign in with your idea.ai account on first connect.",
+  "author": {
+    "name": "idea.ai",
+    "email": "hi@idea.ai",
+    "url": "https://www.idea.ai"
+  },
+  "homepage": "https://www.idea.ai/mcp",
+  "repository": "https://github.com/idea-ai-hq/idea-ai-cursor-grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "idea.ai",
+    "idea-ai",
+    "idea.ai mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
