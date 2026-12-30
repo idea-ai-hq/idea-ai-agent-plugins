@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "idea-ai",
+  "displayName": "idea.ai",
+  "version": "1.2.1",
+  "description": "Generate and edit images, video, music, voice-over and 3D with leading AI models through idea.ai's hosted MCP server, billed to your idea.ai coins.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Make a square logo concept for a coffee shop called North Star and tell me the coin cost first",
+    "Generate a full sound effect pack for my platformer game",
+    "Create a 3D model of a low-poly fox, rig it and make it walk"
+  ],
+  "author": {
+    "name": "idea.ai",
+    "url": "https://www.idea.ai"
+  },
+  "homepage": "https://www.idea.ai/mcp",
+  "repository": "https://github.com/idea-ai-hq/idea-ai-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "idea.ai",
+    "idea-ai",
+    "image generation",
+    "video",
+    "audio",
+    "3d",
+    "game assets"
+  ]
+}
