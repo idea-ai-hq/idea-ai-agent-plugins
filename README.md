@@ -50,8 +50,43 @@ Sign-in uses OAuth. On first connect, the client opens the idea.ai sign-in in yo
 ## What you get
 
 - **MCP server** `idea-ai` at `https://mcp.idea.ai/mcp` (Streamable HTTP, OAuth).
-- **Skill** `idea-ai-generate`: pick a model, quote the coin cost, generate or edit images, video and audio, handle the user's own files, and wait for results.
-- **Skill** `idea-ai-3d`: create 3D models and rig, animate, remesh or retexture them.
+
+### Skills
+
+#### General purpose
+| Skill | Description |
+| --- | --- |
+| `idea-ai-generate` | General-purpose media generation: images, video, audio, text extraction. |
+| `idea-ai-3d` | General 3D model creation and manipulation: create, rig, animate, remesh, retexture. |
+
+#### Web development
+| Skill | Description |
+| --- | --- |
+| `idea-ai-project-assets` | Hero images, placeholders, OG/social images for web projects. |
+| `idea-ai-app-icons` | App icons, favicons, and SVG logos with all required sizes. |
+
+#### Game development
+| Skill | Description |
+| --- | --- |
+| `idea-ai-game-assets` | Router to specialized game asset skills below. |
+| `idea-ai-game-sfx` | Sound effect packs: UI clicks, jump, hit, death, pickups. |
+| `idea-ai-game-music` | Looping background tracks: menu, level, boss, victory. |
+| `idea-ai-character-voices` | NPC dialogue and voice lines from scripts. |
+| `idea-ai-ambience` | Environment loops: forest, rain, city, dungeon. |
+| `idea-ai-textures` | Tileable game textures at power-of-two sizes. |
+| `idea-ai-3d-game-ready` | Optimized 3D models with poly budgets, rigging, animation. |
+| `idea-ai-trailer` | Promo/demo video clips with voice-over and music. |
+
+#### 3D printing
+| Skill | Description |
+| --- | --- |
+| `idea-ai-3d-printing` | Decorative prints: figurines, miniatures, sculptures. |
+| `idea-ai-functional-3d-print` | Functional parts: brackets, mounts, enclosures, adapters. |
+
+#### Web/AR 3D
+| Skill | Description |
+| --- | --- |
+| `idea-ai-3d-web-ar` | Lightweight models for Three.js, model-viewer, and AR. |
 
 ### Tools
 
@@ -74,6 +109,18 @@ The hosted service decides which tools, models and options are available to your
 - "Turn this image into a 5-second video."
 - "Write a warm narration for this script and tell me what it costs first."
 - "Create a 3D model of a low-poly fox, rig it and make it walk."
+- "Add a hero image to the landing page."
+- "Make an OG image for sharing on Twitter."
+- "Generate a full SFX pack for my platformer game."
+- "Create looping background music for each level of my game."
+- "Voice these NPC dialogue lines with different characters."
+- "Make a forest ambience loop to layer under the exploration music."
+- "Create a tileable grass texture at 512×512."
+- "Create a character model for my Three.js game with walk and idle animations."
+- "Make an app icon and generate all the favicon sizes."
+- "3D print a dragon miniature for my tabletop game."
+- "Design a mounting bracket for my Raspberry Pi."
+- "Make a 30-second game trailer with voice-over."
 
 ## Authentication and network
 
