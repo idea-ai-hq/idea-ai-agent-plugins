@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "idea-ai": {
+      "type": "http",
+      "url": "https://mcp.idea.ai/mcp"
+    }
+  }
+}
